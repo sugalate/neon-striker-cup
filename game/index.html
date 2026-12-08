@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NEON STRIKER CUP — Arcade Soccer</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="wrap">
+  <header>
+    <div class="logo">⚽ NEON STRIKER CUP</div>
+    <div id="scoreboard">
+      <span class="team home">NEON</span>
+      <b id="sb-home">0</b><span class="dash">—</span><b id="sb-away">0</b>
+      <span class="team away">VOLT</span>
+      <span id="clock">00:00</span>
+      <span id="phase">READY</span>
+    </div>
+    <div id="meta">
+      <span>Stamina <span class="bar"><i id="stamina"></i></span></span>
+      <span id="mute-hint">M — sound on</span>
+    </div>
+  </header>
+  <main>
+    <div id="stage">
+      <canvas id="game" width="1160" height="700"></canvas>
+      <div id="banner"></div>
+      <div id="overlay">
+        <h1>NEON STRIKER CUP</h1>
+        <p class="tag">Seven-a-side arcade soccer under the floodlights.<br>
+        Dribble, pass and shoot your way past VOLT FC — most goals when the clock dies lifts the cup.</p>
+        <div class="pick">
+          <div>Match length
+            <div class="btnrow" id="len-row">
+              <button data-len="60">1 MIN</button><button data-len="120" class="sel">2 MIN</button><button data-len="180">3 MIN</button>
+            </div>
+          </div>
+          <div>Difficulty
+            <div class="btnrow" id="diff-row">
+              <button data-diff="0" class="sel">CASUAL</button><button data-diff="1">PRO</button>
+            </div>
+          </div>
+        </div>
+        <p class="keys">W A S D / Arrows — move &nbsp;•&nbsp; Shift — sprint &nbsp;•&nbsp; J / X — shoot &nbsp;•&nbsp; K / Z — pass<br>
+        L / C — switch player &nbsp;•&nbsp; Click pitch — shoot at pointer &nbsp;•&nbsp; P — pause &nbsp;•&nbsp; M — mute</p>
+        <button id="start">▶ &nbsp;KICK OFF</button>
+      </div>
+      <div id="fulltime" class="hidden">
+        <h1 id="ft-title">FULL TIME</h1>
+        <div id="ft-score">NEON 0 — 0 VOLT</div>
+        <p id="ft-stats"></p>
+        <button id="again">↻ &nbsp;PLAY AGAIN</button>
+      </div>
+    </div>
+  </main>
+  <footer>Offline • No network • Arena rules: the walls keep the ball live — only the goals end an attack.</footer>
+</div>
+<script src="game.js"></script></body></html>
